@@ -1,0 +1,27 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "roles": ["ROLE_ADMIN", "ROLE_USER"]
+  },
+  {
+    "username": "john",
+    "password": "password123",
+    "roles": ["ROLE_USER"]
+  },
+  {
+    "username": "jane",
+    "password": "jane123",
+    "roles": ["ROLE_USER"]
+  },
+  {
+    "username": "manager",
+    "password": "manager123",
+    "roles": ["ROLE_MANAGER", "ROLE_USER"]
+  },
+  {
+    "username": "testuser",
+    "password": "test123",
+    "roles": ["ROLE_USER"]
+  }
+]

@@ -1,0 +1,8 @@
+.app-shell {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #edf2fb 0%, #f8f9fa 50%, #dee2e6 100%);
+}
+
+.app-toolbar {
+  gap: 8px;
+}
